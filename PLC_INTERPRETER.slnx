@@ -1,3 +1,5 @@
 <Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="PLC_INTERPRETER.Tests/PLC_INTERPRETER.Tests.csproj" Id="16999a7e-237d-4209-87dc-b1f2d865250c" />
   <Project Path="PLC_INTERPRETER/PLC_INTERPRETER.csproj" />
 </Solution>
